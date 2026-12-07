@@ -30,7 +30,7 @@ Python 3.11 or newer. Runtime uses the Python standard library; no API key is re
 
 ## Run
 
-From this directory:
+Clone https://github.com/Jhosep2022/mcp-dependency-intelligence and change into the repository directory, then run:
 
 ```powershell
 $env:PYTHONPATH = "src"
@@ -46,7 +46,7 @@ Example MCP client configuration:
       "command": "python",
       "args": ["-m", "dependency_intelligence.server"],
       "env": {
-        "PYTHONPATH": "C:\\programacion\\mcp-dependency-intelligence\\src"
+        "PYTHONPATH": "C:\\path\\to\\mcp-dependency-intelligence\\src"
       }
     }
   }
