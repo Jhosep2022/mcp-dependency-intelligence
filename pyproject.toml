@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-dependency-intelligence"
+version = "0.1.0"
+description = "MCP server for evidence-backed npm dependency risk analysis"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Project contributors"}]
+
+[project.scripts]
+dependency-intelligence-mcp = "dependency_intelligence.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
